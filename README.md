@@ -15,6 +15,22 @@ Official [Cernovale website](https://cernovale-studio-review.workspace-390700.ch
 
 **Status:** v0.1.0 prototype. DALOS combines reusable Arabic and English tutor prompts with a local, deterministic learning-state engine. It is not a trained model, an LMS, or a clinically validated teaching intervention. No API key is required for the CLI; an external chat model is optional and not included.
 
+## CLI preview
+
+![Actual DALOS CLI status before and after a synthetic assessment: the next concept advances from values to control; the assessment returns PASS and the 42-test suite returns OK.](docs/dalos-cli-evidence.png)
+
+Evidence from the bundled synthetic curriculum using local Python 3.12.16 at source commit [fe9a112](https://github.com/husam-cernovale/DALOS/commit/fe9a112a6e43e3ecc1875484b550ab3d20938df3). The graphic reproduces actual CLI output; it is not an interface mockup or a measure of learning gains.
+
+To reproduce from a fresh repository checkout (or use a new `--state` path):
+
+```bash
+python -m dalos init examples/python-foundations.json --goal "Write and test small Python programs" --level beginner --language en
+python -m dalos status
+python -m dalos assess values --accuracy 2 --reasoning 2 --transfer 1 --evidence "Synthetic assessment example"
+python -m dalos status
+python -m unittest discover -s tests
+```
+
 ## Why DALOS?
 
 Deep instruction should be accurate, staged, and responsive to actual evidence of understanding. A long prompt alone cannot reliably enforce prerequisites or maintain progress across sessions. DALOS separates teaching policy from state and makes advancement explicit and auditable.
