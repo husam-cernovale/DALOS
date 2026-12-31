@@ -1,8 +1,15 @@
 # DALOS
 
-Official [TEN company website](https://ten-studio.workspace-390700.chatgpt.site).
+<a href="https://cernovale-studio-review.workspace-390700.chatgpt.site/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/cernovale-reverse.svg">
+    <img src="docs/brand/cernovale-primary.svg" width="185" alt="Cernovale">
+  </picture>
+</a>
 
-**Deep Adaptive Learning and Omnidisciplinary Study** · A model-agnostic tutoring protocol by Ten.
+Official [Cernovale website](https://cernovale-studio-review.workspace-390700.chatgpt.site/).
+
+**Deep Adaptive Learning and Omnidisciplinary Study** · A model-agnostic tutoring protocol maintained under Cernovale.
 
 [العربية](README.ar.md) · [Research rationale](docs/research.md) · [Architecture](docs/architecture.md) · [Evaluation](docs/evaluation.md)
 
@@ -58,18 +65,14 @@ python -m unittest discover -s tests -v
 
 The CI workflow runs the tests on Python 3.10 and 3.12 after publication. No claims are made about model-level compliance or learning gains; the manual evaluation protocol describes how to test these separately.
 
-## Repository publication
+## Repository
 
-For a new public repository using the authorized GitHub account, first review the MIT license and code. Install/authenticate GitHub CLI (`gh auth login`) and check `gh auth status`. Then from the root:
+The current public repository is [husam-cernovale/DALOS](https://github.com/husam-cernovale/DALOS). To obtain the source:
 
 ```bash
-git init -b stable
-git add .
-git commit -m "Initial DALOS prototype"
-gh repo create ips0ten/DALOS --public --source=. --remote=origin --push
+git clone https://github.com/husam-cernovale/DALOS.git
+cd DALOS
 ```
-
-Confirm the remote default branch in GitHub settings. Alternatively create an empty repository through GitHub's web UI and push the local `stable` branch. This archive is not evidence of publication or a GitHub release.
 
 ## Roadmap
 
